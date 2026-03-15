@@ -1,0 +1,24 @@
+# Python project ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.env
+
+# ChromaDB local storage
+chroma_db/
+
+# Data and Logs
+scraped_docs.jsonl
+cleaned_docs.jsonl
+embed_progress.json
+dummy_bin/
+*.log
+
+# IDEs
+.vscode/
+.idea/
